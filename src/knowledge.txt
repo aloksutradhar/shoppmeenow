@@ -1,0 +1,20 @@
+src/
+│
+├── app/
+│   └── store.js
+│
+├── features/
+│   ├── auth/
+│   │   ├── authSlice.js
+│   │   └── Login.jsx
+│   │
+│   └── theme/
+│       └── themeSlice.js
+│
+├── services/
+│   └── api.js
+│
+├── pages/
+│   └── Users.jsx
+│
+└── main.jsx
